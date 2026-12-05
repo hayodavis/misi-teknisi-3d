@@ -1,0 +1,40 @@
+{
+  "name": "k3-5r-tjkt-misi-teknisi",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Gim Edukasi Ruang Murid: K3, Budaya Kerja 5R, Laporan Tertulis & Konfigurasi Peralatan TJKT (Jenjang SMK - Fase E)",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "vite build",
+    "build:cms": "vite build --mode cms",
+    "preview": "vite preview",
+    "preview:cms": "vite preview --outDir dist-cms",
+    "generate:assets": "node scripts/generate-assets.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@fontsource/plus-jakarta-sans": "^5.2.5",
+    "lucide-react": "^0.479.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.14",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "sharp": "^0.33.5",
+    "tailwindcss": "^4.0.14",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2",
+    "vite-plugin-pwa": "^0.21.2",
+    "vitest": "^3.0.9"
+  }
+}

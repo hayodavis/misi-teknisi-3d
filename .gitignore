@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-cms/
+.vite/
+
+# Logs & OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.local
